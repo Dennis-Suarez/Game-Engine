@@ -1,0 +1,14 @@
+C:\Users\Dennis\source\repos\Game\App\app.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\app.obj
+C:\Users\Dennis\source\repos\Game\App\Input.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\Input.obj
+C:\Users\Dennis\source\repos\Game\App\main.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\main.obj
+C:\Users\Dennis\source\repos\Game\App\MusicTrack.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\MusicTrack.obj
+C:\Users\Dennis\source\repos\Game\App\SFX.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\SFX.obj
+C:\Users\Dennis\source\repos\Game\App\Sprite.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\Sprite.obj
+C:\Users\Dennis\source\repos\Game\Engine\ECS\ECSRegistry.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\ECSRegistry.obj
+C:\Users\Dennis\source\repos\Game\Engine\ECS\Systems\LifeTimeSystem.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\LifeTimeSystem.obj
+C:\Users\Dennis\source\repos\Game\Engine\ECS\Systems\PhysicsSystem.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\PhysicsSystem.obj
+C:\Users\Dennis\source\repos\Game\Engine\Scenes\Scene.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\Scene.obj
+C:\Users\Dennis\source\repos\Game\Engine\Scenes\SceneManager.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\SceneManager.obj
+C:\Users\Dennis\source\repos\Game\game.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\game.obj
+C:\Users\Dennis\source\repos\Game\Test\PhysicsTestScene.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\PhysicsTestScene.obj
+C:\Users\Dennis\source\repos\Game\Test\TestScene.cpp;C:\Users\Dennis\source\repos\Game\Game\x64\Debug\TestScene.obj

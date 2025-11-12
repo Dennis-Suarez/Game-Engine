@@ -1,0 +1,4 @@
+﻿  PhysicsTestScene.cpp
+C:\Users\Dennis\source\repos\Game\Test\PhysicsTestScene.cpp(56,25): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\Dennis\source\repos\Game\Test\PhysicsTestScene.cpp(79,47): warning C4305: 'argument': truncation from 'double' to 'const float'
+  Game.vcxproj -> C:\Users\Dennis\source\repos\Game\x64\Debug\Game.exe
